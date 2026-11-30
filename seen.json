@@ -86,5 +86,13 @@
     "link": "https://www.arpej.fr/fr/residence/aubert-residence-etudiante-vincennes/",
     "price_from": "457.17",
     "title": "Aubert"
+  },
+  "57480": {
+    "available_rooms": 1,
+    "city": "Paris",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-paris-poissonnier/",
+    "price_from": "410.56",
+    "title": "Danielle Casanova"
   }
 }
