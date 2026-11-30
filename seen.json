@@ -86,5 +86,13 @@
     "link": "https://www.arpej.fr/fr/residence/etudiant-bezons/",
     "price_from": "488.96",
     "title": "Guy de Maupassant"
+  },
+  "55875": {
+    "available_rooms": 1,
+    "city": "Vincennes",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/aubert-residence-etudiante-vincennes/",
+    "price_from": "457.17",
+    "title": "Aubert"
   }
 }
