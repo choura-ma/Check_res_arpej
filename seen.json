@@ -80,20 +80,12 @@
     "title": "Jean Zay (partie Pour Jeunes Actifs)"
   },
   "48933": {
-    "available_rooms": 13,
+    "available_rooms": 5,
     "city": "Cesson",
     "is_new": false,
     "link": "https://www.arpej.fr/fr/residence/jean-zayresidence-etudiante-cesson/",
     "price_from": "464.62",
     "title": "Jean Zay (partie Pour Etudiants)"
-  },
-  "48942": {
-    "available_rooms": 1,
-    "city": "Champs-sur-Marne",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-ampere-champs-sur-marne/",
-    "price_from": "438.34",
-    "title": "Ampère"
   },
   "50390": {
     "available_rooms": 1,
