@@ -39,6 +39,14 @@
     "price_from": "441.55",
     "title": "Alpha"
   },
+  "48835": {
+    "available_rooms": 1,
+    "city": "Courbevoie",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/jacques-henri-lartigue-residence-etudiante-courbevoie/",
+    "price_from": "522.78",
+    "title": "Jacques-Henri Lartigue"
+  },
   "48906": {
     "available_rooms": 2,
     "city": "Evry-Courcouronnes",
