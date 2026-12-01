@@ -15,6 +15,22 @@
     "price_from": "439.99",
     "title": "Volti"
   },
+  "48778": {
+    "available_rooms": 1,
+    "city": "Aubervilliers",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/omega-residence-etudiante-aubervilliers/",
+    "price_from": "434.94",
+    "title": "Oméga"
+  },
+  "48799": {
+    "available_rooms": 1,
+    "city": "Neuilly-Plaisance",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/simone-veil-residence-etudiante-neuilly-plaisance/",
+    "price_from": "596.01",
+    "title": "Simone Veil"
+  },
   "48823": {
     "available_rooms": 1,
     "city": "Aubervilliers",
@@ -78,6 +94,14 @@
     "link": "https://www.arpej.fr/fr/residence/residence-etudiante-henri-langlois-bois-darcy/",
     "price_from": "476.72",
     "title": "Henri Langlois"
+  },
+  "52867": {
+    "available_rooms": 1,
+    "city": "Eaubonne",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-eaubonne/",
+    "price_from": "533.4",
+    "title": "George Sand"
   },
   "53833": {
     "available_rooms": 1,
