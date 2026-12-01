@@ -86,13 +86,5 @@
     "link": "https://www.arpej.fr/fr/residence/etudiant-cergy/",
     "price_from": "357.65",
     "title": "Paul Cézanne"
-  },
-  "57480": {
-    "available_rooms": 1,
-    "city": "Paris",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-paris-poissonnier/",
-    "price_from": "410.56",
-    "title": "Danielle Casanova"
   }
 }
