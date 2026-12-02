@@ -7,6 +7,14 @@
     "price_from": "597.47",
     "title": "Porte D'Italie"
   },
+  "48643": {
+    "available_rooms": 1,
+    "city": "Neuilly-sur-Seine",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/neuilly-roule-residence-etudiante-neuilly-sur-seine/",
+    "price_from": "520.76",
+    "title": "Neuilly-Roule"
+  },
   "48660": {
     "available_rooms": 1,
     "city": "Villejuif",
