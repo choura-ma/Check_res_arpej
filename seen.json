@@ -1,12 +1,4 @@
 {
-  "48340": {
-    "available_rooms": 1,
-    "city": "Le Kremlin-Bicêtre",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/porte-ditalie-residence-etudiante-le-kremlin-bicetre/",
-    "price_from": "597.47",
-    "title": "Porte D'Italie"
-  },
   "48643": {
     "available_rooms": 1,
     "city": "Neuilly-sur-Seine",
@@ -30,14 +22,6 @@
     "link": "https://www.arpej.fr/fr/residence/volti-residence-etudiante-cachan/",
     "price_from": "442.43",
     "title": "Volti"
-  },
-  "48754": {
-    "available_rooms": 1,
-    "city": "Montreuil",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/le-rodrigue-residence-etudiante-montreuil/",
-    "price_from": "577.8",
-    "title": "Le Rodrigue"
   },
   "48823": {
     "available_rooms": 1,
