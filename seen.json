@@ -31,6 +31,14 @@
     "price_from": "531.59",
     "title": "Jacques-Henri Lartigue"
   },
+  "48908": {
+    "available_rooms": 1,
+    "city": "Palaiseau",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/edgar-faure-residence-etudiante-palaiseau/",
+    "price_from": "582.08",
+    "title": "Edgar Faure"
+  },
   "48920": {
     "available_rooms": 1,
     "city": "Montreuil",
