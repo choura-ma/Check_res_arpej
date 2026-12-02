@@ -31,14 +31,6 @@
     "price_from": "442.43",
     "title": "Volti"
   },
-  "48731": {
-    "available_rooms": 1,
-    "city": "Vincennes",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/philippe-auguste-residence-jeunes-actifs-vincennes/",
-    "price_from": "501.66",
-    "title": "Philippe Auguste"
-  },
   "48754": {
     "available_rooms": 1,
     "city": "Montreuil",
@@ -70,14 +62,6 @@
     "link": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/",
     "price_from": "558.61",
     "title": "Frida Kahlo"
-  },
-  "48922": {
-    "available_rooms": 2,
-    "city": "Aubervilliers",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
-    "price_from": "700.19",
-    "title": "Carmen Caron (partie Pour Etudiants)"
   },
   "50390": {
     "available_rooms": 1,
