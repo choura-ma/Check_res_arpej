@@ -94,5 +94,13 @@
     "link": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/",
     "price_from": "445.21",
     "title": "Julie Potier"
+  },
+  "61037": {
+    "available_rooms": 4,
+    "city": "Palaiseau",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/claudie-haignere-palaiseau/",
+    "price_from": "401.79",
+    "title": "Claudie Haigneré - Palaiseau"
   }
 }
