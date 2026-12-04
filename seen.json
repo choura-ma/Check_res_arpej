@@ -63,6 +63,14 @@
     "price_from": "558.61",
     "title": "Frida Kahlo"
   },
+  "50002": {
+    "available_rooms": 1,
+    "city": "Saint-Denis",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-saint-denis/",
+    "price_from": "531.16",
+    "title": "George Sand"
+  },
   "50390": {
     "available_rooms": 1,
     "city": "Bois d'Arcy",
