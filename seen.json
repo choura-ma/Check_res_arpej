@@ -31,13 +31,13 @@
     "price_from": "442.43",
     "title": "Volti"
   },
-  "48802": {
-    "available_rooms": 1,
+  "48700": {
+    "available_rooms": 4,
     "city": "Vélizy-Villacoublay",
     "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/victor-guerreau-residence-etudiante-velizy-villacoublay/",
-    "price_from": "452.79",
-    "title": "Victor Guerreau"
+    "link": "https://www.arpej.fr/fr/residence/campuseo-residence-jeunes-actifs-velizy-villacoublay/",
+    "price_from": "619.69",
+    "title": "Campuséo (partie Pour Jeunes Actifs)"
   },
   "48823": {
     "available_rooms": 1,
