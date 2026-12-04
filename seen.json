@@ -31,6 +31,14 @@
     "price_from": "442.43",
     "title": "Volti"
   },
+  "48802": {
+    "available_rooms": 1,
+    "city": "Vélizy-Villacoublay",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/victor-guerreau-residence-etudiante-velizy-villacoublay/",
+    "price_from": "452.79",
+    "title": "Victor Guerreau"
+  },
   "48823": {
     "available_rooms": 1,
     "city": "Aubervilliers",
