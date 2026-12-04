@@ -95,6 +95,14 @@
     "price_from": "609.77",
     "title": "Liberté Saint-Ouen"
   },
+  "55486": {
+    "available_rooms": 2,
+    "city": "SURESNES",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/",
+    "price_from": "559.6",
+    "title": "Charles Frederick Worth"
+  },
   "55500": {
     "available_rooms": 1,
     "city": "Pierrefitte-sur-Seine ",
