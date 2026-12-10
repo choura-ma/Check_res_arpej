@@ -87,6 +87,14 @@
     "price_from": "365.06",
     "title": "Paul Cézanne"
   },
+  "54165": {
+    "available_rooms": 1,
+    "city": "Suresnes",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/etudiante-suresnes/",
+    "price_from": "606.76",
+    "title": "Louis Blériot"
+  },
   "61037": {
     "available_rooms": 6,
     "city": "Palaiseau",
