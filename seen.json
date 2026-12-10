@@ -47,6 +47,14 @@
     "price_from": "446.78",
     "title": "Alpha"
   },
+  "48914": {
+    "available_rooms": 1,
+    "city": "Palaiseau",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/alexandre-manceau-residence-etudiante-palaiseau/",
+    "price_from": "384.2",
+    "title": "Alexandre Manceau (partie Pour Etudiants)"
+  },
   "50390": {
     "available_rooms": 1,
     "city": "Bois d'Arcy",
