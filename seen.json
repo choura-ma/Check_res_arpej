@@ -31,6 +31,14 @@
     "price_from": "442.43",
     "title": "Volti"
   },
+  "48743": {
+    "available_rooms": 1,
+    "city": "Valenton",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/",
+    "price_from": "594.05",
+    "title": "Val Pompadour"
+  },
   "48914": {
     "available_rooms": 1,
     "city": "Palaiseau",
