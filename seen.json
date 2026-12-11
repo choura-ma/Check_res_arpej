@@ -47,14 +47,6 @@
     "price_from": "384.2",
     "title": "Alexandre Manceau (partie Pour Etudiants)"
   },
-  "50002": {
-    "available_rooms": 1,
-    "city": "Saint-Denis",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-saint-denis/",
-    "price_from": "531.16",
-    "title": "George Sand"
-  },
   "50383": {
     "available_rooms": 1,
     "city": "Cergy-Pontoise",
