@@ -95,6 +95,14 @@
     "price_from": "365.06",
     "title": "Paul Cézanne"
   },
+  "54768": {
+    "available_rooms": 2,
+    "city": "La Garenne-Colombes",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/la-garenne-colombes/",
+    "price_from": "433.07",
+    "title": "Raymond Aron"
+  },
   "61037": {
     "available_rooms": 6,
     "city": "Palaiseau",
