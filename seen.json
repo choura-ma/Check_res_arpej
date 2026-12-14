@@ -23,6 +23,14 @@
     "price_from": "614.5",
     "title": "Pierre-gilles De Gennes - Villejuif"
   },
+  "48683": {
+    "available_rooms": 1,
+    "city": "Cachan",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/volti-residence-etudiante-cachan/",
+    "price_from": "442.43",
+    "title": "Volti"
+  },
   "48914": {
     "available_rooms": 1,
     "city": "Palaiseau",
