@@ -95,6 +95,14 @@
     "price_from": "365.06",
     "title": "Paul Cézanne"
   },
+  "58851": {
+    "available_rooms": 1,
+    "city": "Thiais",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiants-thais-arpej/",
+    "price_from": "437.22",
+    "title": "La Belle Épine"
+  },
   "61037": {
     "available_rooms": 6,
     "city": "Palaiseau",
