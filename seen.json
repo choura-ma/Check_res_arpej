@@ -79,6 +79,14 @@
     "price_from": "569.69",
     "title": "Larose"
   },
+  "50411": {
+    "available_rooms": 1,
+    "city": "Cergy-Pontoise",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-paul-delouvrier-cergy-pontoise/",
+    "price_from": "450.06",
+    "title": "Paul Delouvrier"
+  },
   "52867": {
     "available_rooms": 2,
     "city": "Eaubonne",
