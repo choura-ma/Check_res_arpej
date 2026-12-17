@@ -103,6 +103,14 @@
     "price_from": "569.68",
     "title": "Larose"
   },
+  "50401": {
+    "available_rooms": 1,
+    "city": "Gennevilliers",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-baudin-gennevilliers/",
+    "price_from": "558.06",
+    "title": "Baudin"
+  },
   "50411": {
     "available_rooms": 1,
     "city": "Cergy-Pontoise",
