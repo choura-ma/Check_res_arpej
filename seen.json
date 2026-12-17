@@ -119,6 +119,14 @@
     "price_from": "365.06",
     "title": "Paul Cézanne"
   },
+  "53904": {
+    "available_rooms": 1,
+    "city": "Noisiel ",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/etudiante-henri-krasucki-noisiel/",
+    "price_from": "442.9",
+    "title": "Henri Krasucki"
+  },
   "54158": {
     "available_rooms": 1,
     "city": "Saint-Ouen",
