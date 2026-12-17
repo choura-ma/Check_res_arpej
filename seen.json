@@ -7,6 +7,14 @@
     "price_from": "614.49",
     "title": "Pierre-gilles De Gennes - Villejuif"
   },
+  "48700": {
+    "available_rooms": 1,
+    "city": "Vélizy-Villacoublay",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/campuseo-residence-jeunes-actifs-velizy-villacoublay/",
+    "price_from": "619.69",
+    "title": "Campuséo (partie Pour Jeunes Actifs)"
+  },
   "48778": {
     "available_rooms": 1,
     "city": "Aubervilliers",
