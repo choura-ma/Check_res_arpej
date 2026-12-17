@@ -103,14 +103,6 @@
     "price_from": "569.68",
     "title": "Larose"
   },
-  "50401": {
-    "available_rooms": 1,
-    "city": "Gennevilliers",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-baudin-gennevilliers/",
-    "price_from": "558.06",
-    "title": "Baudin"
-  },
   "53833": {
     "available_rooms": 1,
     "city": "Cergy",
@@ -118,6 +110,14 @@
     "link": "https://www.arpej.fr/fr/residence/etudiant-cergy/",
     "price_from": "365.07",
     "title": "Paul Cézanne"
+  },
+  "53932": {
+    "available_rooms": 1,
+    "city": "Bezons",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/etudiant-bezons/",
+    "price_from": "492.49",
+    "title": "Guy de Maupassant"
   },
   "55486": {
     "available_rooms": 1,
