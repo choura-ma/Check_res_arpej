@@ -63,14 +63,6 @@
     "price_from": "342.37",
     "title": "Jazz (partie Pour Jeunes Actifs)"
   },
-  "50002": {
-    "available_rooms": 1,
-    "city": "Saint-Denis",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-saint-denis/",
-    "price_from": "531.17",
-    "title": "George Sand"
-  },
   "50383": {
     "available_rooms": 1,
     "city": "Cergy-Pontoise",
