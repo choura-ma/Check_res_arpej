@@ -23,6 +23,14 @@
     "price_from": "619.69",
     "title": "Campuséo (partie Pour Jeunes Actifs)"
   },
+  "48743": {
+    "available_rooms": 1,
+    "city": "Valenton",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/",
+    "price_from": "594.04",
+    "title": "Val Pompadour"
+  },
   "48764": {
     "available_rooms": 1,
     "city": "Noisiel",
