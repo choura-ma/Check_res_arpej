@@ -31,14 +31,6 @@
     "price_from": "384.21",
     "title": "Alexandre Manceau (partie Pour Etudiants)"
   },
-  "48922": {
-    "available_rooms": 2,
-    "city": "Aubervilliers",
-    "is_new": false,
-    "link": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
-    "price_from": "700.19",
-    "title": "Carmen Caron (partie Pour Etudiants)"
-  },
   "48924": {
     "available_rooms": 1,
     "city": "Cesson",
@@ -54,6 +46,14 @@
     "link": "https://www.arpej.fr/fr/residence/jean-zayresidence-etudiante-cesson/",
     "price_from": "467.91",
     "title": "Jean Zay (partie Pour Etudiants)"
+  },
+  "50223": {
+    "available_rooms": 2,
+    "city": "Montreuil ",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/",
+    "price_from": "528.71",
+    "title": "Georges Méliès"
   },
   "50383": {
     "available_rooms": 1,
