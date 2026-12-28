@@ -15,6 +15,14 @@
     "price_from": "619.69",
     "title": "Campuséo (partie Pour Jeunes Actifs)"
   },
+  "48835": {
+    "available_rooms": 1,
+    "city": "Courbevoie",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/jacques-henri-lartigue-residence-etudiante-courbevoie/",
+    "price_from": "531.59",
+    "title": "Jacques-Henri Lartigue"
+  },
   "48912": {
     "available_rooms": 1,
     "city": "Palaiseau",
@@ -78,6 +86,14 @@
     "link": "https://www.arpej.fr/fr/residence/etudiant-bezons/",
     "price_from": "492.49",
     "title": "Guy de Maupassant"
+  },
+  "54768": {
+    "available_rooms": 2,
+    "city": "La Garenne-Colombes",
+    "is_new": false,
+    "link": "https://www.arpej.fr/fr/residence/la-garenne-colombes/",
+    "price_from": "433.07",
+    "title": "Raymond Aron"
   },
   "58851": {
     "available_rooms": 1,
